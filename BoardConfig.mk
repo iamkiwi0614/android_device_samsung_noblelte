@@ -26,7 +26,7 @@ include device/samsung/universal7420-common/BoardConfigCommon.mk
 DEVICE_PATH := device/samsung/noblelte
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := noblelte,nobleltedd,nobleltedv,nobleltejv,nobleltektt,nobleltelgt,noblelteskt,nobleltetmo,nobleltebmc,nobleltecan
+TARGET_OTA_ASSERT_DEVICE := noblelte,nobleltezt,nobleltedd,nobleltedv,nobleltejv,nobleltektt,nobleltelgt,noblelteskt,nobleltetmo,nobleltebmc,nobleltecan
 
 # Bluetooth
 BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := $(DEVICE_PATH)/bluetooth
@@ -54,3 +54,4 @@ WIFI_HIDL_FEATURE_DUAL_INTERFACE := true
 
 # inherit from the proprietary version
 include vendor/samsung/noblelte/BoardConfigVendor.mk
+include vendor/aosp/config/BoardConfig.mk
